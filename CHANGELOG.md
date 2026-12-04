@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased
+## 1.3.1 - 2026-12-04
+
+### Fixed
+- The new info corners now get the permissions they ask for. 1.3.0 was built with an older SDK that left them out.
+
+## 1.3.0 - 2026-12-04
 
 ### New
 - More info corners: phone battery, when your next calendar event starts, and two of your favorite readings from the Pebble app (Settings, Plugins, Complications).
